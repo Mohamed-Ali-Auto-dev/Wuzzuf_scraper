@@ -1,0 +1,26 @@
+{
+  "name": "wuzzuf-job-scraper",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Production-grade web scraper for Wuzzuf job listings",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "scrape": "node src/index.js"
+  },
+  "keywords": [
+    "wuzzuf",
+    "scraper",
+    "jobs",
+    "playwright"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "playwright": "^1.40.0",
+    "csv-writer": "^1.6.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
